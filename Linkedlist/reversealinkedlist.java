@@ -26,3 +26,4 @@ class reversealinkedlist
         return prev;
     }
 }
+//time complexity is big oh of n and space complexity is constant
