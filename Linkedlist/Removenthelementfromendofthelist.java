@@ -8,7 +8,7 @@
  *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }
  * }
  */
-class removeNthFromEnd {
+class Removenthelementfromendofthelist {
     public ListNode removeNthFromEnd(ListNode head, int n) {
         int count=0;
         ListNode temp=head;
