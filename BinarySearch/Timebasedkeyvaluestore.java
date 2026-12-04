@@ -39,13 +39,9 @@ class TimeMap {
        }
        return ans;
     }
-    public HashMap<String, List<Pair>> getMap() {
-        return map;
+    
     }
-    public void setMap(HashMap<String, List<Pair>> map) {
-        this.map = map;
-    }
-}
+
 
 /**
  * Your TimeMap object will be instantiated and called as such:
