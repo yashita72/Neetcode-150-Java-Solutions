@@ -1,44 +1,46 @@
-# NeetCode 150 — Python Solutions
+# NeetCode 150 — Java Solutions
 
-A collection of Python solutions for the [NeetCode 150](https://neetcode.io/roadmap) coding interview roadmap.
+A structured repository of clean, well-documented Java solutions for the [NeetCode 150](https://neetcode.io/roadmap) coding interview roadmap, focused on optimal time and space complexity.
 
-## Contents
+🔗 **LeetCode Profile:** [yashita-gaur](https://leetcode.com/u/yashita-gaur/)
 
-The solutions are organized by problem category, including:
+---
 
-- Arrays & Hashing
-- Two Pointers
-- Sliding Window
-- Stack
-- Binary Search
-- Linked List
-- Trees
-- Tries
-- Heap / Priority Queue
-- Backtracking
-- Graphs
-- Advanced Graphs
-- 1-D Dynamic Programming
-- 2-D Dynamic Programming
-- Greedy
-- Intervals
-- Math & Geometry
-- Bit Manipulation
+## Repository Structure
 
-## Running the Solutions
+The solutions are organized by core Data Structures & Algorithms topics:
 
-Make sure Python 3.9 or later is installed, then run any solution from the repository root:
+- **Arrays & Hashing**
+- **Two Pointers**
+- **Sliding Window**
+- **Stack**
+- **Binary Search**
+- **Linked List**
+- **Trees**
+- **Tries**
+- **Heap / Priority Queue**
+- **Backtracking**
+- **Graphs**
+- **Advanced Graphs**
+- **1-D Dynamic Programming**
+- **2-D Dynamic Programming**
+- **Greedy**
+- **Intervals**
+- **Math & Geometry**
+- **Bit Manipulation**
+
+---
+
+## Getting Started
+
+### Prerequisites
+- Java Development Kit (JDK) 17 or higher
+
+### Running a Solution
+Clone the repository and compile/run any solution file from the root directory:
 
 ```bash
-python path/to/solution.py
-```
-
-Some files may include example test cases or functions intended to be imported into a test runner.
-
-## Disclaimer
-
-These solutions are intended for learning and interview preparation. Try solving each problem yourself before reviewing the implementation.
-
-## License
-
-This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
+git clone [https://github.com/your-username/your-repo-name.git](https://github.com/your-username/your-repo-name.git)
+cd your-repo-name
+javac path/to/Solution.java
+java path/to/Solution
