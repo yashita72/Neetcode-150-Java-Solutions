@@ -2,7 +2,8 @@
 
 A structured repository of clean, well-documented Java solutions for the [NeetCode 150](https://neetcode.io/roadmap) coding interview roadmap, focused on optimal time and space complexity.
 
-🔗 **LeetCode Profile:** [yashita-gaur](https://leetcode.com/u/yashita-gaur/)
+- 🔗 **Problem Roadmap & List:** [NeetCode.io](https://neetcode.io/)
+- 💻 **LeetCode Profile:** [yashita-gaur](https://leetcode.com/u/yashita-gaur/)
 
 ---
 
@@ -39,8 +40,21 @@ The solutions are organized by core Data Structures & Algorithms topics:
 ### Running a Solution
 Clone the repository and compile/run any solution file from the root directory:
 
-```bash
-git clone [https://github.com/your-username/your-repo-name.git](https://github.com/your-username/your-repo-name.git)
-cd your-repo-name
+~~~bash
+git clone https://github.com/yashita72/Neetcode-150-Java-Solutions.git
+cd Neetcode-150-Java-Solutions
 javac path/to/Solution.java
 java path/to/Solution
+~~~
+
+*(Note: Most files contain LeetCode-style `Solution` classes designed to be run against custom test cases or directly on the LeetCode platform.)*
+
+---
+
+## Usage & Disclaimer
+
+This repository is maintained for interview preparation, algorithmic practice, and reference. If you are preparing for technical interviews, attempt each problem independently before reviewing the implementations here.
+
+## License
+
+Distributed under the MIT License. See the [LICENSE](LICENSE) file for more information.
