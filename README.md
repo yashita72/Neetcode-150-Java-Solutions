@@ -1,44 +1,60 @@
-# NeetCode 150 — Python Solutions
+# NeetCode 150 — Java Solutions
 
-A collection of Python solutions for the [NeetCode 150](https://neetcode.io/roadmap) coding interview roadmap.
+A structured repository of clean, well-documented Java solutions for the [NeetCode 150](https://neetcode.io/roadmap) coding interview roadmap, focused on optimal time and space complexity.
 
-## Contents
+- 🔗 **Problem Roadmap & List:** [NeetCode.io](https://neetcode.io/)
+- 💻 **LeetCode Profile:** [yashita-gaur](https://leetcode.com/u/yashita-gaur/)
 
-The solutions are organized by problem category, including:
+---
 
-- Arrays & Hashing
-- Two Pointers
-- Sliding Window
-- Stack
-- Binary Search
-- Linked List
-- Trees
-- Tries
-- Heap / Priority Queue
-- Backtracking
-- Graphs
-- Advanced Graphs
-- 1-D Dynamic Programming
-- 2-D Dynamic Programming
-- Greedy
-- Intervals
-- Math & Geometry
-- Bit Manipulation
+## Repository Structure
 
-## Running the Solutions
+The solutions are organized by core Data Structures & Algorithms topics:
 
-Make sure Python 3.9 or later is installed, then run any solution from the repository root:
+- **Arrays & Hashing**
+- **Two Pointers**
+- **Sliding Window**
+- **Stack**
+- **Binary Search**
+- **Linked List**
+- **Trees**
+- **Tries**
+- **Heap / Priority Queue**
+- **Backtracking**
+- **Graphs**
+- **Advanced Graphs**
+- **1-D Dynamic Programming**
+- **2-D Dynamic Programming**
+- **Greedy**
+- **Intervals**
+- **Math & Geometry**
+- **Bit Manipulation**
 
-```bash
-python path/to/solution.py
-```
+---
 
-Some files may include example test cases or functions intended to be imported into a test runner.
+## Getting Started
 
-## Disclaimer
+### Prerequisites
+- Java Development Kit (JDK) 17 or higher
 
-These solutions are intended for learning and interview preparation. Try solving each problem yourself before reviewing the implementation.
+### Running a Solution
+Clone the repository and compile/run any solution file from the root directory:
+
+~~~bash
+git clone https://github.com/yashita72/Neetcode-150-Java-Solutions.git
+cd Neetcode-150-Java-Solutions
+javac path/to/Solution.java
+java path/to/Solution
+~~~
+
+*(Note: Most files contain LeetCode-style `Solution` classes designed to be run against custom test cases or directly on the LeetCode platform.)*
+
+---
+
+## Usage & Disclaimer
+
+This repository is maintained for interview preparation, algorithmic practice, and reference. If you are preparing for technical interviews, attempt each problem independently before reviewing the implementations here.
 
 ## License
 
-This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
+Distributed under the MIT License. See the [LICENSE](LICENSE) file for more information.
