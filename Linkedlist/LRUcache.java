@@ -1,3 +1,4 @@
+import java.util.HashMap;
 class LRUCache {
     HashMap<Integer,Node> map=new HashMap<>();
     class Node{
