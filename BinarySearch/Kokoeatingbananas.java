@@ -1,3 +1,4 @@
+package BinarySearch;
 class Kokoeatingbananas {
     public int minEatingSpeed(int[] piles, int h) {
         int left=1;
